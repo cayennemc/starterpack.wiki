@@ -22,8 +22,8 @@ Since StarterPack uses NBT to form items, you can use absolutely any tags, such 
   }
 }
 ```
-Sometimes it may be more convenient to use an online command generator to issue items, instead of forming the NBT tree yourself.
-In this case, it is worth considering the features of JSON. Pay attention to this command to issue a shield:
+Sometimes it may be more convenient to use an online command generator to give items, instead of forming the NBT tree yourself.
+In this case, it is worth considering the features of JSON. Pay attention to this command to give a shield:
 
 `/give @p minecraft:shield{BlockEntityTag:{Base:2,Patterns:[{Color:14,Pattern:"cre"},{Color:15,Pattern:"mc"}]}}`
 
