@@ -1,0 +1,1 @@
+If you find an error in the text, please create an [issue](https://github.com/cayennemc/starterpack/issues/new?labels=wiki).
