@@ -60,4 +60,20 @@ Tooltip, Command execution, Text style
     }
 }
 ```
+## Inventory slots
+```json
+{
+  "Slot": 38,
+  "Item": {
+    "id": "minecraft:leather_chestplate",
+    "Count": 1,
+    "tag": {
+      "display": {
+        "color": 14800849
+      },
+      "Unbreakable": 1
+    }
+  }
+}
+```
 
